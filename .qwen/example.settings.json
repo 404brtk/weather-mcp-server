@@ -1,0 +1,16 @@
+{
+  "sessionTokenLimit": 32000,
+  "mcpServers": {
+    "weather": {
+      "command": "uv",
+      "args": [
+        "run",
+        "--directory",
+        "/path/to/weather-mcp-server",
+        "python",
+        "weather_server.py"
+      ],
+      "transport": "stdio"
+    }
+  }
+}
